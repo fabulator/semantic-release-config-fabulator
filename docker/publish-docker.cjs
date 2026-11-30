@@ -22,7 +22,7 @@ module.exports = async ({ name }, { nextRelease: { version }, logger }) => {
 
   if (isProdRelease) {
     await publish(`${major}.${minor}`);
-    await publish(`${major}`);
+    await publish(major);
     await publish('latest');
     return;
   }

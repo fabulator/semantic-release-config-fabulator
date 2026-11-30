@@ -1,4 +1,4 @@
-const path = require('path');
+const path = require('node:path');
 const config = require('../src/index.cjs');
 
 const dockerPackage = `fabulator/${process.env.npm_package_name}`;
@@ -35,7 +35,7 @@ module.exports = {
     '@semantic-release/github',
     {
       path: path.resolve(__dirname, './publish-docker.cjs'),
-      name: `${dockerPackage}`,
+      name: dockerPackage,
     },
   ],
   addChannel: ['@semantic-release/github'],
