@@ -1,6 +1,22 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v8.1.0 (2026-12-03)
+### Changed
+- [a69d2bb](https://github.com/fabulator/semantic-release-config-fabulator/commit/a69d2bbd24085d325667b0fe9b7f3cc3465e6083) Update Node.js to >=26.14.0 (#293)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+- [c12c9a5](https://github.com/fabulator/semantic-release-config-fabulator/commit/c12c9a56082cb3c036bc09d4287490eaea15a469) Update dev dependency eslint-config-fabulator to v7  (#292)
+
+* Changed: Update dev dependency eslint-config-fabulator to v7 NO_RELEASE
+
+* Fixed: eslint rules
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Michal Ozogán <michal@ozogan.eu>
+
 ## v8.0.2 (2026-11-24)
 ### Fixed
 - [efd7621](https://github.com/fabulator/semantic-release-config-fabulator/commit/efd7621daf65ffc43518d462bd0ea70d397885f9) Ignore commits hidden from changelog when deciding release type (#291)
