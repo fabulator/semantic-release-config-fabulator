@@ -1,6 +1,12 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v8.2.0 (2026-12-11)
+### Changed
+- [a053541](https://github.com/fabulator/semantic-release-config-fabulator/commit/a05354119e8faec50866297ee4bb1c4687235127) Update Node.js to >=26.15.0 (#294)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+
 ## v8.1.0 (2026-12-03)
 ### Changed
 - [a69d2bb](https://github.com/fabulator/semantic-release-config-fabulator/commit/a69d2bbd24085d325667b0fe9b7f3cc3465e6083) Update Node.js to >=26.14.0 (#293)
